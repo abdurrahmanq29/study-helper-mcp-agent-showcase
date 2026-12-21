@@ -1,0 +1,24 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Secrets, OAuth Tokens & Credentials
+.env
+.env.*
+*credentials*.json
+*token*.json
+*.pem
+*.key
+
+# Local Data, Course PDFs & Generated Artifacts (never commit in showcase)
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.pdf
+data/
+logs/
